@@ -1,0 +1,16 @@
+{
+  "network": "testnet",
+  "payments": [
+    {
+      "address": "utest13puvv4vaqnl5l4hhxwcy6grdsyuuf0zv2jyle3rlaaqhfe44hmadj7pqcpdn7r52v76qepw785dmuh6z25wksyu7yyukyh30plzkl0aee8srkaadzc4taxa4nlq3ezjpvq3nsr79fyydurqg3tqzjqw435rjhs4d2z9955xpc595j4qc",
+      "amount_zatoshi": 4950000,
+      "label": "Order #42",
+      "memo_utf8": "inv:42"
+    },
+    {
+      "address": "utest1kzhpmwtz8r3ud5a8e23zlhus69pn340he7xa0q0gkrdk882dwr2cpnjjs0ppvutuaw9c9qcypasrw3g97wmel9l2e56u9u5htwu4rxgy68flt0j7v48w689pnmtxzn0dhu72cczak4d74sfj3re0pe6v5xyafhu54h4wccrfhgv8dgrj",
+      "amount_zatoshi": 50000,
+      "memo_utf8": "inv:42"
+    }
+  ]
+}

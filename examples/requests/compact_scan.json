@@ -1,0 +1,44 @@
+{
+  "keys": [
+    {
+      "key_id": "merchant_1",
+      "ufvk": "uviewtest1vc2jxeslnnzqz0nzl5fqn5a83vgr45gjywpzj5kwmsdyaayslfgc3k8640c2anx9v2rsvzcpy0tgyq42tkt6fqnfctpca9ta4dp28sw5t8mt6679cvcm9kapcvam0gp46x3wwug0u7t6pym2u5hxvnwuvmxd5sfjsw99hz9t80xq9yc4vv4cx66uscwlcc667pap3t5a4mg82ct4pz6xkslt0zqmjuhmr0rgysmepknatkdyxhezv8rzhph3dkp4naymhs9zq5jq709tmu6f7r0raky0n2tztp3fy9wztscvduny8e7pzzxya7l8nccgn9s688ydg20vmy8563z8e3qcjlsk4kxn6c9llvlzglme6vprrt7cvt62rws4suwcmsyddec9zkk6s"
+    },
+    {
+      "key_id": "platform_fee",
+      "ufvk": "uviewtest1kmm7q5ltvzlugztj5m74384vzx6pgsa9ekzrp76vr80kfaq42yrkthr79j5zw6g2fg7s50p6yzkzer2yucpphafxxu47hzy9e42hu5f6fjcuq83ggtvdqfkrws7r5hdjygw95vwuuglptdst2s2hz4949wtcg7h7wu853gr5m893ww7sllhxc476ny804u0f4df8sl6mke9jega3fgd7e846557pt5fs5aqt0h3dece0fce6vs5lgh48lx7n0an7ygwkhn6935cxzn4nljse6duqswdn2ut83g297yn7pcu606uqjde500lcupmqvsdyyr5t5p076nvvxy3cyqywtx2hpkwmjjg2y7vm309a47cwrtrt686wp4wfzdtazs29zsalf9sgpf6vh"
+    }
+  ],
+  "network": "testnet",
+  "transactions": [
+    {
+      "block_height": 3600000,
+      "ironwood_actions": [],
+      "orchard_actions": [
+        {
+          "ciphertext": "be0fea2c4b80f3c9b74e8f47ad60c04e6123a2fc43a23ab387f6497a42786ac16dca09100f1b477c86f8615969aac43cde8aeae2",
+          "cmx": "3e37a9553e9d2d9e24c58248a2ad7f14626cd18af69c7ec8ebc8cdb9d897c51e",
+          "ephemeral_key": "53d81c613e6945438d5d72e1375c373e7057e5b4bfe56225f472d3255a700b29",
+          "index": 0,
+          "nullifier": "6cead0396f8b68605353331330d75304ed236a49baf91efb0060ae6bc5c3fa15"
+        },
+        {
+          "ciphertext": "6672f779c84bf59fd0c6f5ce86a237e0b823e5d76cfbddb44d52a139ba5ccfeb0302bd0f81fc50df46dc542e9b39dc5b10653fce",
+          "cmx": "066265c00df85e724c012629d58fe6cf55b49e46e3cacfec37ec5e5c522aa00b",
+          "ephemeral_key": "1bc233a2f66eb272b2fad30345ade0a5ddf821bfe93cbd8ea95f8839b7f5d91b",
+          "index": 1,
+          "nullifier": "715e59a273df12de4c1784bdee878381ba5de5a009d0ca5fb022127d02f2bc04"
+        },
+        {
+          "ciphertext": "114867dd8a06fc2c63b508c51857f34d595533539c14cc32df684d10e0a963e14865459a54a305e37a61dc395d9e4f7b1468c5b2",
+          "cmx": "e0473b593cff15f0347e6059994c6605e1ec9cb0aa91d6f8f170f2d80eeccd33",
+          "ephemeral_key": "b0c9bc5082c44cce07da66038684a84cb28e2b59a71c28d4ddb686927a057aad",
+          "index": 2,
+          "nullifier": "fb5ce4cbc939928fb015d699dfd855b3a7bf974dffc35f509ce1d144a59e8408"
+        }
+      ],
+      "sapling_outputs": [],
+      "txid": "c5067ae722f857b5cb16c2647ab399e26b11047097cd059b5472c82b8460eba6"
+    }
+  ]
+}

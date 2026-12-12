@@ -1,0 +1,9 @@
+target/
+.git/
+.idea/
+.vscode/
+*.md
+!README.md
+Dockerfile
+docker-compose.yml
+examples/

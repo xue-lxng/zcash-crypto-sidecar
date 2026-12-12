@@ -1,0 +1,35 @@
+# Published on 127.0.0.1 only: the sidecar must be reachable only from the internal network.
+services:
+  zcash-crypto-sidecar:
+    build:
+      context: .
+    image: zcash-crypto-sidecar:local
+    container_name: zcash-crypto-sidecar
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      BIND_ADDR: "0.0.0.0:8080"
+      MAX_BODY_MB: "10"
+      KEY_CACHE_SIZE: "10000"
+      REQUEST_TIMEOUT_SECS: "30"
+      MAX_KEYS_PER_REQUEST: "1000"
+      MAX_SCAN_WORK: "500000"
+      LOG_FORMAT: "json"
+      RUST_LOG: "info"
+    healthcheck:
+      test: ["CMD", "/usr/local/bin/zcash-crypto-sidecar", "healthcheck"]
+      interval: 15s
+      timeout: 5s
+      start_period: 5s
+      retries: 3
+    read_only: true
+    # CRYPTO_CONCURRENCY defaults to `cpus`, which keeps threads under pids_limit and memory under mem_limit: tune all three together.
+    cpus: 2
+    mem_limit: 1g
+    pids_limit: 256
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+    # Longer than REQUEST_TIMEOUT_SECS (30) so in-flight requests finish on deploy.
+    stop_grace_period: 35s

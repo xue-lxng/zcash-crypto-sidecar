@@ -1,0 +1,57 @@
+[package]
+name = "zcash-crypto-sidecar"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Stateless watch-only HTTP/JSON crypto adapter for Zcash (Orchard, Ironwood, Sapling)"
+readme = "README.md"
+publish = false
+
+[dependencies]
+# Pinned to zcash_client_backend 0.25.0's set; default features off so no prover code (halo2_proofs, bellman) is compiled in.
+zcash_keys = { version = "0.17", default-features = false, features = ["std", "orchard", "sapling"] }
+zcash_primitives = { version = "0.31", default-features = false, features = ["std"] }
+zcash_protocol = { version = "0.11", default-features = false, features = ["std"] }
+zcash_address = { version = "0.14", default-features = false, features = ["std"] }
+zcash_note_encryption = "0.5.1"
+orchard = { version = "0.16", default-features = false, features = ["std"] }
+sapling = { package = "sapling-crypto", version = "0.9", default-features = false, features = ["std"] }
+zip32 = "0.3"
+zip321 = "0.10"
+
+axum = { version = "0.8.9", features = ["macros"] }
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "macros", "signal", "net", "sync", "time"] }
+tower-http = { version = "0.7.1", features = ["trace", "timeout", "limit", "catch-panic", "request-id"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+hex = "0.4.3"
+thiserror = "2.0.21"
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter", "json", "fmt"] }
+moka = { version = "0.12.16", features = ["sync"] }
+rayon = "1.12.0"
+
+[dev-dependencies]
+http-body-util = "0.1.5"
+tower = { version = "0.5.3", features = ["util"] }
+rand = "0.10"
+nonempty = "0.11"
+rstest = "0.29.1"
+jubjub = "=0.11.1"
+tokio = { version = "1.54.2", features = ["io-util"] }
+
+[[bench]]
+name = "throughput"
+harness = false
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
+
+# Unoptimised crypto makes tests slow.
+[profile.dev.package."*"]
+opt-level = 2
+
+[lints.rust]
+unsafe_code = "forbid"
