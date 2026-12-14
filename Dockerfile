@@ -46,4 +46,9 @@ STOPSIGNAL SIGTERM
 HEALTHCHECK --interval=15s --timeout=5s --start-period=5s --retries=3 \
     CMD ["/usr/local/bin/zcash-crypto-sidecar", "healthcheck"]
 
+LABEL org.opencontainers.image.title="zcash-crypto-sidecar" \
+    org.opencontainers.image.description="Stateless watch-only HTTP/JSON crypto adapter for Zcash (Orchard, Ironwood, Sapling)" \
+    org.opencontainers.image.source="https://github.com/xue-lxng/zcash-crypto-sidecar" \
+    org.opencontainers.image.licenses="MIT"
+
 ENTRYPOINT ["/usr/local/bin/zcash-crypto-sidecar"]

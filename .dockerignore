@@ -1,5 +1,6 @@
 target/
 .git/
+.github/
 .idea/
 .vscode/
 *.md
